@@ -1,0 +1,62 @@
+// Q1
+var username;
+
+// Q2
+var myName = "Hamza Marfani";
+
+// Q3
+var message = "Hello World";
+alert(message);
+
+// Q4
+var studentName = "Hamza Marfani";
+var age = "18 years old";
+var course = "Web & App Development";
+
+alert(studentName);
+alert(age);
+alert(course);
+
+// Q5
+var pizza = "PIZZA\nPIZZ\nPIZ\nPI\nP";
+alert(pizza);
+
+// Q6
+var children = 2;
+var partner = "Ayesha";
+var location = "Karachi";
+var job = "Software Engineer";
+
+alert(
+  "You will be a " +
+    job +
+    " in " +
+    location +
+    ", and married to " +
+    partner +
+    " with " +
+    children +
+    " children."
+);
+
+// Q7
+var email = "hamza@example.com";
+alert("My email address is " + email);
+
+// Q8
+var book = "A smarter way to learn JavaScript";
+alert("I am trying to learn from the book " + book);
+
+// Q9
+var student = "Hamza Marfani";
+var studentAge = 18;
+var institute = "SMIT";
+var subject = "Mobile & Cloud Computing";
+
+document.write("My name is " + student + "<br>");
+document.write("I am " + studentAge + " years old<br>");
+document.write("I study in " + institute + "<br>");
+document.write("I take " + subject + " classes<br>");
+
+// Q10
+document.write("▬▬▬▬▬▬▬▬▬ஜ۩۞۩ஜ▬▬▬▬▬▬▬▬▬");
